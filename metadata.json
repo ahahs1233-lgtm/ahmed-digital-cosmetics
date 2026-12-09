@@ -1,0 +1,6 @@
+{
+  "name": "كوزمتك خالد - متجر العطور ومستحضرات التجميل",
+  "description": "متجر كوزمتك خالد الإلكتروني للعطور الأصلية والمكياج ومنتجات العناية بالبشرة والشعر مع توصيل لجميع محافظات العراق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
