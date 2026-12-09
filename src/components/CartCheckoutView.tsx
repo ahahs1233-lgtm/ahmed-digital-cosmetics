@@ -79,7 +79,7 @@ export const CartCheckoutView: React.FC<CartCheckoutViewProps> = ({
               تم استلام طلبك بنجاح
             </span>
             <h1 className="text-xl font-extrabold text-[#0F5257]">
-              شكراً لتسوقك من كوزمتك خالد
+              شكراً لتسوقك من لمسة جمال
             </h1>
             <p className="text-xs text-[#4E7478] tabular-nums">
               رقم الطلب: <strong className="text-[#0F5257]">{lastOrder.id}</strong> · حصلت على{' '}

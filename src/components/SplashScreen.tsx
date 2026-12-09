@@ -14,7 +14,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({ onDismiss }) => {
       transition={{ duration: 0.45, ease: 'easeOut' }}
       onClick={onDismiss}
       className="fixed inset-0 z-50 bg-white flex flex-col items-center justify-center gap-4 select-none cursor-pointer"
-      aria-label="شاشة الترحيب - كوزمتك خالد"
+      aria-label="شاشة الترحيب - لمسة جمال"
     >
       <motion.div
         animate={{ scale: [1, 1.07, 1] }}
@@ -25,7 +25,7 @@ export const SplashScreen: React.FC<SplashScreenProps> = ({ onDismiss }) => {
 
       <div className="text-center space-y-0.5">
         <h1 className="text-2xl font-extrabold text-[#0F5257] tracking-tight">
-          كوزمتك خالد
+          لمسة جمال
         </h1>
         <p className="text-xs font-semibold text-[#4E7478]">
           للعطور والكوزماتك

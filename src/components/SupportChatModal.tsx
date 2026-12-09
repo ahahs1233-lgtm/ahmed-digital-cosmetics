@@ -27,7 +27,7 @@ function getAutoReply(question: string): string {
     return 'التوصيل داخل بغداد خلال 24 ساعة، ولباقي محافظات العراق خلال 24 إلى 48 ساعة، والدفع نقداً عند الاستلام.';
   }
   if (question.includes('أصلية') || question.includes('اصلي')) {
-    return 'نعم بالتأكيد! جميع العطور ومنتجات العناية والمكياج في كوزمتك خالد أصلية 100% ومضمونة من الوكلاء الرسميين.';
+    return 'نعم بالتأكيد! جميع العطور ومنتجات العناية والمكياج في لمسة جمال أصلية 100% ومضمونة من الوكلاء الرسميين.';
   }
   if (question.includes('جيفار')) {
     return 'تتوفر لدينا أحدث بدائل العطور العالمية من جيفار بأسعار تبدأ من 24,500 د.ع وثبات ممتاز يدوم طوال اليوم.';
@@ -35,7 +35,7 @@ function getAutoReply(question: string): string {
   if (question.includes('نقاط') || question.includes('المحفظة')) {
     return 'مع كل طلب تكسب نقاط ولاء تضاف تلقائياً إلى محفظتك، ويمكنك استبدالها بخصومات نقدية على طلباتك القادمة.';
   }
-  return 'أهلاً بكِ في خدمة عملاء كوزمتك خالد! تم استلام رسالتك وسيقوم فريقنا بالرد عليك فوراً، كما يمكنك تصفح الأقسام والطلب مباشرة.';
+  return 'أهلاً بكِ في خدمة عملاء لمسة جمال! تم استلام رسالتك وسيقوم فريقنا بالرد عليك فوراً، كما يمكنك تصفح الأقسام والطلب مباشرة.';
 }
 
 export const SupportChatModal: React.FC<SupportChatModalProps> = ({
@@ -46,7 +46,7 @@ export const SupportChatModal: React.FC<SupportChatModalProps> = ({
     {
       id: 'm1',
       sender: 'support',
-      text: 'مرحباً بكِ في كوزمتك خالد للعطور والكوزماتك! كيف يمكننا مساعدتك اليوم؟',
+      text: 'مرحباً بكِ في لمسة جمال للعطور والكوزماتك! كيف يمكننا مساعدتك اليوم؟',
       time: 'الآن',
     },
   ]);
@@ -83,7 +83,7 @@ export const SupportChatModal: React.FC<SupportChatModalProps> = ({
           className="fixed inset-0 z-50 bg-black/50 backdrop-blur-xs flex items-end sm:items-center justify-center"
           role="dialog"
           aria-modal="true"
-          aria-label="دعم عملاء كوزمتك خالد"
+          aria-label="دعم عملاء لمسة جمال"
         >
           <motion.div
             initial={{ y: 40, opacity: 0 }}
@@ -97,7 +97,7 @@ export const SupportChatModal: React.FC<SupportChatModalProps> = ({
               <div className="flex items-center gap-3">
                 <TealLogoCircle size="sm" />
                 <div>
-                  <h2 className="text-sm font-extrabold">خدمة عملاء كوزمتك خالد</h2>
+                  <h2 className="text-sm font-extrabold">خدمة عملاء لمسة جمال</h2>
                   <p className="text-[11px] text-[#4FD1D9] font-semibold">
                     متصل الآن · رد فوري
                   </p>

@@ -25,12 +25,12 @@ export const Header: React.FC<HeaderProps> = ({
           type="button"
           onClick={onGoHome}
           className="flex items-center gap-2.5 text-right focus:outline-none focus-visible:ring-2 focus-visible:ring-[#4FD1D9] rounded-xl py-0.5 shrink-0"
-          aria-label="الرئيسية - كوزمتك خالد"
+          aria-label="الرئيسية - لمسة جمال"
         >
           <TealLogoCircle size="sm" />
           <div className="leading-tight">
             <span className="block text-[15px] font-extrabold text-[#0F5257] whitespace-nowrap">
-              كوزمتك خالد
+              لمسة جمال
             </span>
             <span className="block text-[11px] font-semibold text-[#4E7478] whitespace-nowrap">
               للعطور والكوزماتك

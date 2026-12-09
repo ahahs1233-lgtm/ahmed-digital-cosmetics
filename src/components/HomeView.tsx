@@ -198,7 +198,7 @@ export const HomeView: React.FC<HomeViewProps> = ({
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
           placeholder="ابحث عن عطر، مكياج، أو ماركة..."
-          aria-label="ابحث في متجر كوزمتك خالد"
+          aria-label="ابحث في متجر لمسة جمال"
           className="w-full h-11 pr-10 pl-10 rounded-full bg-white border border-[#0F5257]/12 shadow-[0_3px_12px_rgba(15,82,87,0.05)] text-xs sm:text-sm text-[#0F5257] placeholder:text-[#7D9B9E] focus:outline-none focus:border-[#4FD1D9]"
         />
         {searchQuery && (
@@ -676,14 +676,14 @@ export const HomeView: React.FC<HomeViewProps> = ({
           <section aria-labelledby="featured-shelf-heading" className="space-y-3">
             <div className="flex items-center justify-between">
               <h2 id="featured-shelf-heading" className="text-base font-extrabold text-[#0F5257]">
-                مختارات كوزمتك خالد
+                مختارات لمسة جمال
               </h2>
               <button
                 type="button"
                 onClick={() => onOpenCatalog({ title: 'جميع المنتجات' })}
                 className="text-xs font-bold text-[#33B6BE]"
               >
-                عرض الـ 24 منتج
+                عرض الـ 25 منتج
               </button>
             </div>
             <div className="flex items-stretch gap-3 overflow-x-auto no-scrollbar pb-1">
