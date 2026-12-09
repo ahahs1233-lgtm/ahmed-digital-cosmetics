@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="400" height="400">
+  <defs>
+    <radialGradient id="studioGlow" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#FCEEF0" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="caseTeal" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#196E74"/>
+      <stop offset="100%" stop-color="#0B3B3F"/>
+    </linearGradient>
+    <linearGradient id="goldTrim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FBE094"/>
+      <stop offset="50%" stop-color="#E5B242"/>
+      <stop offset="100%" stop-color="#B9821E"/>
+    </linearGradient>
+    <radialGradient id="blushPan" cx="42%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#F6A6A2"/>
+      <stop offset="55%" stop-color="#E8737A"/>
+      <stop offset="100%" stop-color="#C9525E"/>
+    </radialGradient>
+    <linearGradient id="mirrorGlass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#EBF7F8"/>
+      <stop offset="100%" stop-color="#D7ECEE"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="400" fill="#FFFFFF"/>
+  <rect width="400" height="400" fill="url(#studioGlow)"/>
+  <!-- Floor shadow -->
+  <ellipse cx="200" cy="342" rx="112" ry="16" fill="#0F5257" fill-opacity="0.10"/>
+  <!-- Upper open mirror lid -->
+  <ellipse cx="200" cy="126" rx="92" ry="68" fill="url(#caseTeal)"/>
+  <ellipse cx="200" cy="126" rx="84" ry="60" fill="url(#goldTrim)"/>
+  <ellipse cx="200" cy="126" rx="78" ry="54" fill="url(#mirrorGlass)"/>
+  <path d="M142,102 L176,84 L216,156 L182,170 Z" fill="#FFFFFF" fill-opacity="0.5"/>
+  <!-- Hinge -->
+  <rect x="172" y="182" width="56" height="14" rx="5" fill="url(#goldTrim)"/>
+  <!-- Bottom compact base -->
+  <circle cx="200" cy="258" r="98" fill="url(#caseTeal)"/>
+  <circle cx="200" cy="254" r="90" fill="url(#goldTrim)"/>
+  <circle cx="200" cy="254" r="80" fill="url(#blushPan)"/>
+  <!-- Subtle pressed powder texture rings -->
+  <circle cx="200" cy="254" r="66" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.5"/>
+  <circle cx="200" cy="254" r="46" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+  <ellipse cx="172" cy="226" rx="22" ry="10" transform="rotate(-24 172 226)" fill="#FFFFFF" fill-opacity="0.28"/>
+</svg>

@@ -344,17 +344,17 @@ export const ProductVisual: React.FC<ProductVisualProps> = ({
   variant = 'card',
   className = '',
 }) => {
-  const [imgFailed, setImgFailed] = useState(false);
+  const [imgState, setImgState] = useState<'primary' | 'placeholder' | 'svg'>(
+    product.imageUrl ? 'primary' : 'svg'
+  );
 
-  if (product.imageUrl && !imgFailed) {
+  if (imgState === 'primary' && product.imageUrl) {
     return (
-      <div className={`relative w-full h-full bg-white overflow-hidden ${className}`}>
+      <div className={`relative w-full h-full aspect-square bg-white overflow-hidden ${className}`}>
         <img
           src={product.imageUrl}
           alt={product.name}
-          referrerPolicy="no-referrer"
-          loading="lazy"
-          onError={() => setImgFailed(true)}
+          onError={() => setImgState('placeholder')}
           className={`w-full h-full object-cover transition-transform duration-300 ${
             variant === 'closeup' ? 'scale-125 object-center' : 'group-hover:scale-105'
           }`}
@@ -363,8 +363,21 @@ export const ProductVisual: React.FC<ProductVisualProps> = ({
     );
   }
 
+  if (imgState === 'placeholder') {
+    return (
+      <div className={`relative w-full h-full aspect-square bg-[#F2FBFC] overflow-hidden ${className}`}>
+        <img
+          src="images/placeholder-product.svg"
+          alt={product.name}
+          onError={() => setImgState('svg')}
+          className="w-full h-full object-contain p-2"
+        />
+      </div>
+    );
+  }
+
   return (
-    <div className={`relative w-full h-full bg-white overflow-hidden ${className}`}>
+    <div className={`relative w-full h-full aspect-square bg-white overflow-hidden ${className}`}>
       <SvgProductArt
         id={product.id}
         artKind={product.artKind}
